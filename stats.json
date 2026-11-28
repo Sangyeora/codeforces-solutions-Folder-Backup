@@ -1,11 +1,11 @@
 {
-  "totalSolved": 29,
+  "totalSolved": 30,
   "currentStreak": 2,
   "maxStreak": 6,
   "lastSyncDate": "2026-11-28",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
-    "easy": 12,
+    "easy": 13,
     "medium": 12,
     "hard": 2,
     "basic": 3
@@ -39,7 +39,8 @@
     "LeetCode_3754._Concatenate_Non-Zero_Digits_and_Multiply_by_Sum_I": true,
     "LeetCode_Concatenate_Non-Zero_Digits_and_Multiply_by_Sum_I": true,
     "Codeforces_A._Noldbach_problem": true,
-    "LeetCode_3731._Find_Missing_Elements": true
+    "LeetCode_3731._Find_Missing_Elements": true,
+    "Codeforces_2256A._Three_Numbers_on_the_Blackboard": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -52,9 +53,10 @@
     "2026-11-24": 3,
     "2026-11-25": 3,
     "2026-11-27": 3,
-    "2026-11-28": 1
+    "2026-11-28": 2
   },
   "todayProblems": [
-    "3731. Find Missing Elements"
+    "3731. Find Missing Elements",
+    "2256A. Three Numbers on the Blackboard"
   ]
 }
