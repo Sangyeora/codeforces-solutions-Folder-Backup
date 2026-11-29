@@ -29,3 +29,4 @@
 | 27 | [A. Noldbach problem](./Codeforces/Medium/A.%20Noldbach%20problem) | [Codeforces](https://codeforces.com/problemset/problem/17/A) | Medium | 27 Nov 2026 | 10:55 am |
 | 28 | [3731. Find Missing Elements](./LeetCode/Easy/3731.%20Find%20Missing%20Elements) | [LeetCode](https://leetcode.com/problems/find-missing-elements/?envType=daily-question&envId=2026-09-23) | Easy | 28 Nov 2026 | 10:34 pm |
 | 29 | [2256A. Three Numbers on the Blackboard](./Codeforces/Easy/2256A.%20Three%20Numbers%20on%20the%20Blackboard) | [Codeforces](https://codeforces.com/problemset/problem/2256/A) | Easy | 28 Nov 2026 | 10:36 pm |
+| 30 | [2254B.Evanescent](./Codeforces/Medium/2254B.Evanescent) | [Codeforces](https://codeforces.com/problemset/problem/2254/B) | Medium | 29 Nov 2026 | 10:19 pm |
