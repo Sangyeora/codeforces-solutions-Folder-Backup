@@ -1,11 +1,11 @@
 {
-  "totalSolved": 32,
+  "totalSolved": 33,
   "currentStreak": 3,
   "maxStreak": 6,
   "lastSyncDate": "2026-11-29",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
-    "easy": 14,
+    "easy": 15,
     "medium": 13,
     "hard": 2,
     "basic": 3
@@ -42,7 +42,8 @@
     "LeetCode_3731._Find_Missing_Elements": true,
     "Codeforces_2256A._Three_Numbers_on_the_Blackboard": true,
     "Codeforces_2254B.Evanescent": true,
-    "LeetCode_3090._Maximum_Length_Substring_With_Two_Occurrences": true
+    "LeetCode_3090._Maximum_Length_Substring_With_Two_Occurrences": true,
+    "LeetCode_Maximum_Length_Substring_With_Two_Occurrences": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -56,10 +57,11 @@
     "2026-11-25": 3,
     "2026-11-27": 3,
     "2026-11-28": 2,
-    "2026-11-29": 2
+    "2026-11-29": 3
   },
   "todayProblems": [
     "2254B.Evanescent",
-    "3090. Maximum Length Substring With Two Occurrences"
+    "3090. Maximum Length Substring With Two Occurrences",
+    "Maximum Length Substring With Two Occurrences"
   ]
 }
