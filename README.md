@@ -32,3 +32,4 @@
 | 30 | [2254B.Evanescent](./Codeforces/Medium/2254B.Evanescent) | [Codeforces](https://codeforces.com/problemset/problem/2254/B) | Medium | 29 Nov 2026 | 10:19 pm |
 | 31 | [3090. Maximum Length Substring With Two Occurrences](./LeetCode/Easy/3090.%20Maximum%20Length%20Substring%20With%20Two%20Occurrences) | [LeetCode](https://leetcode.com/problems/maximum-length-substring-with-two-occurrences/description/?envType=daily-question&envId=2026-09-23) | Easy | 29 Nov 2026 | 10:46 pm |
 | 32 | [Maximum Length Substring With Two Occurrences](./LeetCode/Easy/Maximum%20Length%20Substring%20With%20Two%20Occurrences) | [LeetCode](https://leetcode.com/problems/maximum-length-substring-with-two-occurrences/) | Easy | 29 Nov 2026 | 10:47 pm |
+| 33 | [2255A. Hot Potatoes at the Fairy Warehouse](./Codeforces/Hard/2255A.%20Hot%20Potatoes%20at%20the%20Fairy%20Warehouse) | [Codeforces](https://codeforces.com/problemset/problem/2255/A) | Hard | 30 Nov 2026 | 08:56 pm |
