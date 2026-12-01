@@ -37,3 +37,4 @@
 | 35 | [Can Make Arithmetic Progression From Sequence](./LeetCode/Easy/Can%20Make%20Arithmetic%20Progression%20From%20Sequence) | [LeetCode](https://leetcode.com/problems/can-make-arithmetic-progression-from-sequence/) | Easy | 30 Nov 2026 | 08:57 pm |
 | 36 | [2247B. Yet Another Constructive](./Codeforces/Easy/2247B.%20Yet%20Another%20Constructive) | [Codeforces](https://codeforces.com/problemset/problem/2247/B) | Easy | 01 Dec 2026 | 10:29 am |
 | 37 | [Ugly Number III](./LeetCode/Medium/Ugly%20Number%20III) | [LeetCode](https://leetcode.com/problems/ugly-number-iii/) | Medium | 01 Dec 2026 | 10:33 am |
+| 38 | [1201. Ugly Number III](./LeetCode/Medium/1201.%20Ugly%20Number%20III) | [LeetCode](https://leetcode.com/problems/ugly-number-iii/description/?envType=daily-question&envId=2026-12-01) | Medium | 01 Dec 2026 | 10:34 am |
