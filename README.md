@@ -35,3 +35,4 @@
 | 33 | [2255A. Hot Potatoes at the Fairy Warehouse](./Codeforces/Hard/2255A.%20Hot%20Potatoes%20at%20the%20Fairy%20Warehouse) | [Codeforces](https://codeforces.com/problemset/problem/2255/A) | Hard | 30 Nov 2026 | 08:56 pm |
 | 34 | [1502. Can Make Arithmetic Progression From Sequence](./LeetCode/Easy/1502.%20Can%20Make%20Arithmetic%20Progression%20From%20Sequence) | [LeetCode](https://leetcode.com/problems/can-make-arithmetic-progression-from-sequence/description/) | Easy | 30 Nov 2026 | 08:57 pm |
 | 35 | [Can Make Arithmetic Progression From Sequence](./LeetCode/Easy/Can%20Make%20Arithmetic%20Progression%20From%20Sequence) | [LeetCode](https://leetcode.com/problems/can-make-arithmetic-progression-from-sequence/) | Easy | 30 Nov 2026 | 08:57 pm |
+| 36 | [2247B. Yet Another Constructive](./Codeforces/Easy/2247B.%20Yet%20Another%20Constructive) | [Codeforces](https://codeforces.com/problemset/problem/2247/B) | Easy | 01 Dec 2026 | 10:29 am |
