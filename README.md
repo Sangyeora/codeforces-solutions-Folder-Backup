@@ -39,3 +39,4 @@
 | 37 | [Ugly Number III](./LeetCode/Medium/Ugly%20Number%20III) | [LeetCode](https://leetcode.com/problems/ugly-number-iii/) | Medium | 01 Dec 2026 | 10:33 am |
 | 38 | [1201. Ugly Number III](./LeetCode/Medium/1201.%20Ugly%20Number%20III) | [LeetCode](https://leetcode.com/problems/ugly-number-iii/description/?envType=daily-question&envId=2026-12-01) | Medium | 01 Dec 2026 | 10:34 am |
 | 39 | [Smallest String With Swaps](./LeetCode/Medium/Smallest%20String%20With%20Swaps) | [LeetCode](https://leetcode.com/problems/smallest-string-with-swaps/) | Medium | 02 Dec 2026 | 10:43 pm |
+| 40 | [1202. Smallest String With Swaps](./LeetCode/Medium/1202.%20Smallest%20String%20With%20Swaps) | [LeetCode](https://leetcode.com/problems/smallest-string-with-swaps/description/?envType=daily-question&envId=2026-12-02) | Medium | 02 Dec 2026 | 10:53 pm |

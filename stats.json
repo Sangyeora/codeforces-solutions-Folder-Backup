@@ -1,12 +1,12 @@
 {
-  "totalSolved": 40,
+  "totalSolved": 41,
   "currentStreak": 6,
   "maxStreak": 6,
   "lastSyncDate": "2026-12-02",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 18,
-    "medium": 16,
+    "medium": 17,
     "hard": 3,
     "basic": 3
   },
@@ -50,7 +50,8 @@
     "Codeforces_2247B._Yet_Another_Constructive": true,
     "LeetCode_Ugly_Number_III": true,
     "LeetCode_1201._Ugly_Number_III": true,
-    "LeetCode_Smallest_String_With_Swaps": true
+    "LeetCode_Smallest_String_With_Swaps": true,
+    "LeetCode_1202._Smallest_String_With_Swaps": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -67,9 +68,10 @@
     "2026-11-29": 3,
     "2026-11-30": 3,
     "2026-12-01": 3,
-    "2026-12-02": 1
+    "2026-12-02": 2
   },
   "todayProblems": [
-    "Smallest String With Swaps"
+    "Smallest String With Swaps",
+    "1202. Smallest String With Swaps"
   ]
 }
