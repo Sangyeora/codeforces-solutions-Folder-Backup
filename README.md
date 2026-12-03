@@ -43,3 +43,4 @@
 | 41 | [2238A. Another Puzzle from Papyrus](./Codeforces/Easy/2238A.%20Another%20Puzzle%20from%20Papyrus) | [Codeforces](https://codeforces.com/problemset/problem/2238/A) | Easy | 02 Dec 2026 | 11:10 pm |
 | 42 | [3867. Sum of GCD of Formed Pairs](./LeetCode/Medium/3867.%20Sum%20of%20GCD%20of%20Formed%20Pairs) | [LeetCode](https://leetcode.com/problems/sum-of-gcd-of-formed-pairs/?envType=daily-question&envId=2026-12-02) | Medium | 03 Dec 2026 | 06:10 pm |
 | 43 | [Sum of GCD of Formed Pairs](./LeetCode/Medium/Sum%20of%20GCD%20of%20Formed%20Pairs) | [LeetCode](https://leetcode.com/problems/sum-of-gcd-of-formed-pairs/) | Medium | 03 Dec 2026 | 06:10 pm |
+| 44 | [2246B. ezraft and Array](./Codeforces/Easy/2246B.%20ezraft%20and%20Array) | [Codeforces](https://codeforces.com/problemset/problem/2246/B) | Easy | 03 Dec 2026 | 06:13 pm |
