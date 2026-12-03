@@ -41,3 +41,4 @@
 | 39 | [Smallest String With Swaps](./LeetCode/Medium/Smallest%20String%20With%20Swaps) | [LeetCode](https://leetcode.com/problems/smallest-string-with-swaps/) | Medium | 02 Dec 2026 | 10:43 pm |
 | 40 | [1202. Smallest String With Swaps](./LeetCode/Medium/1202.%20Smallest%20String%20With%20Swaps) | [LeetCode](https://leetcode.com/problems/smallest-string-with-swaps/description/?envType=daily-question&envId=2026-12-02) | Medium | 02 Dec 2026 | 10:53 pm |
 | 41 | [2238A. Another Puzzle from Papyrus](./Codeforces/Easy/2238A.%20Another%20Puzzle%20from%20Papyrus) | [Codeforces](https://codeforces.com/problemset/problem/2238/A) | Easy | 02 Dec 2026 | 11:10 pm |
+| 42 | [3867. Sum of GCD of Formed Pairs](./LeetCode/Medium/3867.%20Sum%20of%20GCD%20of%20Formed%20Pairs) | [LeetCode](https://leetcode.com/problems/sum-of-gcd-of-formed-pairs/?envType=daily-question&envId=2026-12-02) | Medium | 03 Dec 2026 | 06:10 pm |
