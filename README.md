@@ -46,3 +46,4 @@
 | 44 | [2246B. ezraft and Array](./Codeforces/Easy/2246B.%20ezraft%20and%20Array) | [Codeforces](https://codeforces.com/problemset/problem/2246/B) | Easy | 03 Dec 2026 | 06:13 pm |
 | 45 | [Shift 2D Grid](./LeetCode/Easy/Shift%202D%20Grid) | [LeetCode](https://leetcode.com/problems/shift-2d-grid/) | Easy | 04 Dec 2026 | 09:30 pm |
 | 46 | [1260. Shift 2D Grid](./LeetCode/Easy/1260.%20Shift%202D%20Grid) | [LeetCode](https://leetcode.com/problems/shift-2d-grid/description/?envType=daily-question&envId=2026-12-02) | Easy | 04 Dec 2026 | 09:31 pm |
+| 47 | [2238B.Crimson Triples](./Codeforces/Easy/2238B.Crimson%20Triples) | [Codeforces](https://codeforces.com/problemset/problem/2238/B) | Easy | 04 Dec 2026 | 09:32 pm |
