@@ -49,3 +49,4 @@
 | 47 | [2238B.Crimson Triples](./Codeforces/Easy/2238B.Crimson%20Triples) | [Codeforces](https://codeforces.com/problemset/problem/2238/B) | Easy | 04 Dec 2026 | 09:32 pm |
 | 48 | [Median of Two Sorted Arrays](./LeetCode/Hard/Median%20of%20Two%20Sorted%20Arrays) | [LeetCode](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Hard | 05 Dec 2026 | 08:11 pm |
 | 49 | [4. Median of Two Sorted Arrays](./LeetCode/Hard/4.%20Median%20of%20Two%20Sorted%20Arrays) | [LeetCode](https://leetcode.com/problems/median-of-two-sorted-arrays/description/) | Hard | 05 Dec 2026 | 08:15 pm |
+| 50 | [2245A. Who Watches the Watchpig?](./Codeforces/Easy/2245A.%20Who%20Watches%20the%20Watchpig%3F) | [Codeforces](https://codeforces.com/problemset/problem/2245/A) | Easy | 05 Dec 2026 | 08:21 pm |

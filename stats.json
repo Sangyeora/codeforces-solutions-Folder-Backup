@@ -1,11 +1,11 @@
 {
-  "totalSolved": 50,
+  "totalSolved": 51,
   "currentStreak": 9,
   "maxStreak": 9,
   "lastSyncDate": "2026-12-05",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
-    "easy": 23,
+    "easy": 24,
     "medium": 19,
     "hard": 5,
     "basic": 3
@@ -60,7 +60,8 @@
     "LeetCode_1260._Shift_2D_Grid": true,
     "Codeforces_2238B.Crimson_Triples": true,
     "LeetCode_Median_of_Two_Sorted_Arrays": true,
-    "LeetCode_4._Median_of_Two_Sorted_Arrays": true
+    "LeetCode_4._Median_of_Two_Sorted_Arrays": true,
+    "Codeforces_2245A._Who_Watches_the_Watchpig?": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -80,10 +81,11 @@
     "2026-12-02": 3,
     "2026-12-03": 3,
     "2026-12-04": 3,
-    "2026-12-05": 2
+    "2026-12-05": 3
   },
   "todayProblems": [
     "Median of Two Sorted Arrays",
-    "4. Median of Two Sorted Arrays"
+    "4. Median of Two Sorted Arrays",
+    "2245A. Who Watches the Watchpig?"
   ]
 }
