@@ -1,13 +1,13 @@
 {
-  "totalSolved": 49,
+  "totalSolved": 50,
   "currentStreak": 9,
   "maxStreak": 9,
   "lastSyncDate": "2026-12-05",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 23,
     "medium": 19,
-    "hard": 4,
+    "hard": 5,
     "basic": 3
   },
   "syncedProblems": {
@@ -59,7 +59,8 @@
     "LeetCode_Shift_2D_Grid": true,
     "LeetCode_1260._Shift_2D_Grid": true,
     "Codeforces_2238B.Crimson_Triples": true,
-    "LeetCode_Median_of_Two_Sorted_Arrays": true
+    "LeetCode_Median_of_Two_Sorted_Arrays": true,
+    "LeetCode_4._Median_of_Two_Sorted_Arrays": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -79,9 +80,10 @@
     "2026-12-02": 3,
     "2026-12-03": 3,
     "2026-12-04": 3,
-    "2026-12-05": 1
+    "2026-12-05": 2
   },
   "todayProblems": [
-    "Median of Two Sorted Arrays"
+    "Median of Two Sorted Arrays",
+    "4. Median of Two Sorted Arrays"
   ]
 }

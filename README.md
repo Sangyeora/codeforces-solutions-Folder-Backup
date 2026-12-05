@@ -48,3 +48,4 @@
 | 46 | [1260. Shift 2D Grid](./LeetCode/Easy/1260.%20Shift%202D%20Grid) | [LeetCode](https://leetcode.com/problems/shift-2d-grid/description/?envType=daily-question&envId=2026-12-02) | Easy | 04 Dec 2026 | 09:31 pm |
 | 47 | [2238B.Crimson Triples](./Codeforces/Easy/2238B.Crimson%20Triples) | [Codeforces](https://codeforces.com/problemset/problem/2238/B) | Easy | 04 Dec 2026 | 09:32 pm |
 | 48 | [Median of Two Sorted Arrays](./LeetCode/Hard/Median%20of%20Two%20Sorted%20Arrays) | [LeetCode](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Hard | 05 Dec 2026 | 08:11 pm |
+| 49 | [4. Median of Two Sorted Arrays](./LeetCode/Hard/4.%20Median%20of%20Two%20Sorted%20Arrays) | [LeetCode](https://leetcode.com/problems/median-of-two-sorted-arrays/description/) | Hard | 05 Dec 2026 | 08:15 pm |
