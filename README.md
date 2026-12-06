@@ -52,3 +52,4 @@
 | 50 | [2245A. Who Watches the Watchpig?](./Codeforces/Easy/2245A.%20Who%20Watches%20the%20Watchpig%3F) | [Codeforces](https://codeforces.com/problemset/problem/2245/A) | Easy | 05 Dec 2026 | 08:21 pm |
 | 51 | [59A. Word](./Codeforces/Easy/59A.%20Word) | [Codeforces](https://codeforces.com/problemset/problem/59/A) | Easy | 06 Dec 2026 | 11:31 pm |
 | 52 | [Longest Palindromic Substring](./LeetCode/Medium/Longest%20Palindromic%20Substring) | [LeetCode](https://leetcode.com/problems/longest-palindromic-substring/) | Medium | 06 Dec 2026 | 11:32 pm |
+| 53 | [5. Longest Palindromic Substring](./LeetCode/Medium/5.%20Longest%20Palindromic%20Substring) | [LeetCode](https://leetcode.com/problems/longest-palindromic-substring/description/) | Medium | 06 Dec 2026 | 11:33 pm |

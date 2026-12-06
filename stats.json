@@ -1,12 +1,12 @@
 {
-  "totalSolved": 53,
+  "totalSolved": 54,
   "currentStreak": 10,
   "maxStreak": 10,
   "lastSyncDate": "2026-12-06",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 25,
-    "medium": 20,
+    "medium": 21,
     "hard": 5,
     "basic": 3
   },
@@ -63,7 +63,8 @@
     "LeetCode_4._Median_of_Two_Sorted_Arrays": true,
     "Codeforces_2245A._Who_Watches_the_Watchpig?": true,
     "Codeforces_59A._Word": true,
-    "LeetCode_Longest_Palindromic_Substring": true
+    "LeetCode_Longest_Palindromic_Substring": true,
+    "LeetCode_5._Longest_Palindromic_Substring": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -84,10 +85,11 @@
     "2026-12-03": 3,
     "2026-12-04": 3,
     "2026-12-05": 3,
-    "2026-12-06": 2
+    "2026-12-06": 3
   },
   "todayProblems": [
     "59A. Word",
-    "Longest Palindromic Substring"
+    "Longest Palindromic Substring",
+    "5. Longest Palindromic Substring"
   ]
 }
