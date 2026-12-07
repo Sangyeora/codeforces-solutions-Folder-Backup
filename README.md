@@ -55,3 +55,4 @@
 | 53 | [5. Longest Palindromic Substring](./LeetCode/Medium/5.%20Longest%20Palindromic%20Substring) | [LeetCode](https://leetcode.com/problems/longest-palindromic-substring/description/) | Medium | 06 Dec 2026 | 11:33 pm |
 | 54 | [2252A. Boss Fight](./Codeforces/Easy/2252A.%20Boss%20Fight) | [Codeforces](https://codeforces.com/problemset/problem/2252/A) | Easy | 07 Dec 2026 | 11:26 pm |
 | 55 | [9. Palindrome Number](./LeetCode/Easy/9.%20Palindrome%20Number) | [LeetCode](https://leetcode.com/problems/palindrome-number/) | Easy | 07 Dec 2026 | 11:29 pm |
+| 56 | [Palindrome Number](./LeetCode/Easy/Palindrome%20Number) | [LeetCode](https://leetcode.com/problems/palindrome-number/) | Easy | 07 Dec 2026 | 11:36 pm |
