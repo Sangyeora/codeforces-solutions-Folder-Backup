@@ -56,3 +56,4 @@
 | 54 | [2252A. Boss Fight](./Codeforces/Easy/2252A.%20Boss%20Fight) | [Codeforces](https://codeforces.com/problemset/problem/2252/A) | Easy | 07 Dec 2026 | 11:26 pm |
 | 55 | [9. Palindrome Number](./LeetCode/Easy/9.%20Palindrome%20Number) | [LeetCode](https://leetcode.com/problems/palindrome-number/) | Easy | 07 Dec 2026 | 11:29 pm |
 | 56 | [Palindrome Number](./LeetCode/Easy/Palindrome%20Number) | [LeetCode](https://leetcode.com/problems/palindrome-number/) | Easy | 07 Dec 2026 | 11:36 pm |
+| 57 | [Note Editorial Editorial Solutions Solutions Submissions Submissions Accepted Code Testcase Testcase Test Result 9. Palindrome Number](./LeetCode/Easy/Note%20Editorial%20Editorial%20Solutions%20Solutions%20Submissions%20Submissions%20Accepted%20Code%20Testcase%20Testcase%20Test%20Result%209.%20Palindrome%20Number) | [LeetCode](https://leetcode.com/problems/palindrome-number/description/) | Easy | 07 Dec 2026 | 11:37 pm |
