@@ -1,12 +1,12 @@
 {
-  "totalSolved": 59,
+  "totalSolved": 60,
   "currentStreak": 12,
   "maxStreak": 12,
   "lastSyncDate": "2026-12-08",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 29,
-    "medium": 22,
+    "medium": 23,
     "hard": 5,
     "basic": 3
   },
@@ -69,7 +69,8 @@
     "LeetCode_9._Palindrome_Number": true,
     "LeetCode_Palindrome_Number": true,
     "LeetCode_Note_Editorial_Editorial_Solutions_Solutions_Submissions_Submissions_Accepted_Code_Testcase_Testcase_Test_Result_9._Palindrome_Number": true,
-    "LeetCode_Container_With_Most_Water": true
+    "LeetCode_Container_With_Most_Water": true,
+    "LeetCode_11._Container_With_Most_Water": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -92,9 +93,10 @@
     "2026-12-05": 3,
     "2026-12-06": 3,
     "2026-12-07": 4,
-    "2026-12-08": 1
+    "2026-12-08": 2
   },
   "todayProblems": [
-    "Container With Most Water"
+    "Container With Most Water",
+    "11. Container With Most Water"
   ]
 }
