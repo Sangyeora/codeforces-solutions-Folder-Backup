@@ -60,3 +60,4 @@
 | 58 | [Container With Most Water](./LeetCode/Medium/Container%20With%20Most%20Water) | [LeetCode](https://leetcode.com/problems/container-with-most-water/) | Medium | 08 Dec 2026 | 07:40 pm |
 | 59 | [11. Container With Most Water](./LeetCode/Medium/11.%20Container%20With%20Most%20Water) | [LeetCode](https://leetcode.com/problems/container-with-most-water/description/) | Medium | 08 Dec 2026 | 07:42 pm |
 | 60 | [2284A2. 15K4JR3B (Hard Version)](./Codeforces/Easy/2284A2.%2015K4JR3B%20(Hard%20Version)) | [Codeforces](https://codeforces.com/problemset/problem/2284/A2) | Easy | 08 Dec 2026 | 07:49 pm |
+| 61 | [2258](./Codeforces/Easy/2258) | [Codeforces](https://codeforces.com/problemset/problem/2258/A) | Easy | 09 Dec 2026 | 11:22 pm |
