@@ -65,3 +65,4 @@
 | 63 | [12. Integer to Roman](./LeetCode/Medium/12.%20Integer%20to%20Roman) | [LeetCode](https://leetcode.com/problems/integer-to-roman/description/) | Medium | 09 Dec 2026 | 11:23 pm |
 | 64 | [Roman to Integer](./LeetCode/Easy/Roman%20to%20Integer) | [LeetCode](https://leetcode.com/problems/roman-to-integer/) | Easy | 10 Dec 2026 | 03:32 pm |
 | 65 | [13. Roman to Integer](./LeetCode/Easy/13.%20Roman%20to%20Integer) | [LeetCode](https://leetcode.com/problems/roman-to-integer/) | Easy | 10 Dec 2026 | 11:20 pm |
+| 66 | [2277B. Sequence Decreasing](./Codeforces/Easy/2277B.%20Sequence%20Decreasing) | [Codeforces](https://codeforces.com/problemset/problem/2277/B) | Easy | 10 Dec 2026 | 11:22 pm |
