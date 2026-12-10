@@ -63,3 +63,4 @@
 | 61 | [2258](./Codeforces/Easy/2258) | [Codeforces](https://codeforces.com/problemset/problem/2258/A) | Easy | 09 Dec 2026 | 11:22 pm |
 | 62 | [Integer to Roman](./LeetCode/Medium/Integer%20to%20Roman) | [LeetCode](https://leetcode.com/problems/integer-to-roman/) | Medium | 09 Dec 2026 | 11:23 pm |
 | 63 | [12. Integer to Roman](./LeetCode/Medium/12.%20Integer%20to%20Roman) | [LeetCode](https://leetcode.com/problems/integer-to-roman/description/) | Medium | 09 Dec 2026 | 11:23 pm |
+| 64 | [Roman to Integer](./LeetCode/Easy/Roman%20to%20Integer) | [LeetCode](https://leetcode.com/problems/roman-to-integer/) | Easy | 10 Dec 2026 | 03:32 pm |

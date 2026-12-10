@@ -1,11 +1,11 @@
 {
-  "totalSolved": 64,
-  "currentStreak": 13,
-  "maxStreak": 13,
-  "lastSyncDate": "2026-12-09",
-  "todayCount": 3,
+  "totalSolved": 65,
+  "currentStreak": 14,
+  "maxStreak": 14,
+  "lastSyncDate": "2026-12-10",
+  "todayCount": 1,
   "difficultyCounts": {
-    "easy": 31,
+    "easy": 32,
     "medium": 25,
     "hard": 5,
     "basic": 3
@@ -74,7 +74,8 @@
     "Codeforces_2284A2._15K4JR3B_(Hard_Version)": true,
     "Codeforces_2258": true,
     "LeetCode_Integer_to_Roman": true,
-    "LeetCode_12._Integer_to_Roman": true
+    "LeetCode_12._Integer_to_Roman": true,
+    "LeetCode_Roman_to_Integer": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -98,11 +99,10 @@
     "2026-12-06": 3,
     "2026-12-07": 4,
     "2026-12-08": 3,
-    "2026-12-09": 3
+    "2026-12-09": 3,
+    "2026-12-10": 1
   },
   "todayProblems": [
-    "2258",
-    "Integer to Roman",
-    "12. Integer to Roman"
+    "Roman to Integer"
   ]
 }
