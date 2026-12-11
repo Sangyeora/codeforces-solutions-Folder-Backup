@@ -1,11 +1,11 @@
 {
-  "totalSolved": 68,
+  "totalSolved": 69,
   "currentStreak": 15,
   "maxStreak": 15,
   "lastSyncDate": "2026-12-11",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
-    "easy": 35,
+    "easy": 36,
     "medium": 25,
     "hard": 5,
     "basic": 3
@@ -78,7 +78,8 @@
     "LeetCode_Roman_to_Integer": true,
     "LeetCode_13._Roman_to_Integer": true,
     "Codeforces_2277B._Sequence_Decreasing": true,
-    "LeetCode_14._Longest_Common_Prefix": true
+    "LeetCode_14._Longest_Common_Prefix": true,
+    "Codeforces_A._Creating_Abbreviations": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -104,9 +105,10 @@
     "2026-12-08": 3,
     "2026-12-09": 3,
     "2026-12-10": 3,
-    "2026-12-11": 1
+    "2026-12-11": 2
   },
   "todayProblems": [
-    "14. Longest Common Prefix"
+    "14. Longest Common Prefix",
+    "A. Creating Abbreviations"
   ]
 }
