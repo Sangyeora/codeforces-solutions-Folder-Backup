@@ -66,3 +66,4 @@
 | 64 | [Roman to Integer](./LeetCode/Easy/Roman%20to%20Integer) | [LeetCode](https://leetcode.com/problems/roman-to-integer/) | Easy | 10 Dec 2026 | 03:32 pm |
 | 65 | [13. Roman to Integer](./LeetCode/Easy/13.%20Roman%20to%20Integer) | [LeetCode](https://leetcode.com/problems/roman-to-integer/) | Easy | 10 Dec 2026 | 11:20 pm |
 | 66 | [2277B. Sequence Decreasing](./Codeforces/Easy/2277B.%20Sequence%20Decreasing) | [Codeforces](https://codeforces.com/problemset/problem/2277/B) | Easy | 10 Dec 2026 | 11:22 pm |
+| 67 | [14. Longest Common Prefix](./LeetCode/Easy/14.%20Longest%20Common%20Prefix) | [LeetCode](https://leetcode.com/problems/longest-common-prefix/description/) | Easy | 11 Dec 2026 | 02:32 pm |
