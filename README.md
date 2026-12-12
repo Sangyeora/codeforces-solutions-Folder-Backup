@@ -68,3 +68,4 @@
 | 66 | [2277B. Sequence Decreasing](./Codeforces/Easy/2277B.%20Sequence%20Decreasing) | [Codeforces](https://codeforces.com/problemset/problem/2277/B) | Easy | 10 Dec 2026 | 11:22 pm |
 | 67 | [14. Longest Common Prefix](./LeetCode/Easy/14.%20Longest%20Common%20Prefix) | [LeetCode](https://leetcode.com/problems/longest-common-prefix/description/) | Easy | 11 Dec 2026 | 02:32 pm |
 | 68 | [A. Creating Abbreviations](./Codeforces/Easy/A.%20Creating%20Abbreviations) | [Codeforces](https://codeforces.com/problemset/problem/2257/A) | Easy | 11 Dec 2026 | 02:42 pm |
+| 69 | [2258A. Odd Eraser](./Codeforces/Easy/2258A.%20Odd%20Eraser) | [Codeforces](https://codeforces.com/problemset/problem/2258/A) | Easy | 12 Dec 2026 | 09:33 pm |
