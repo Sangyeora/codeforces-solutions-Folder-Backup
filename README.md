@@ -70,3 +70,4 @@
 | 68 | [A. Creating Abbreviations](./Codeforces/Easy/A.%20Creating%20Abbreviations) | [Codeforces](https://codeforces.com/problemset/problem/2257/A) | Easy | 11 Dec 2026 | 02:42 pm |
 | 69 | [2258A. Odd Eraser](./Codeforces/Easy/2258A.%20Odd%20Eraser) | [Codeforces](https://codeforces.com/problemset/problem/2258/A) | Easy | 12 Dec 2026 | 09:33 pm |
 | 70 | [2283A - Numbers on the Board](./Codeforces/basic/2283A%20-%20Numbers%20on%20the%20Board) | [Codeforces](https://codeforces.com/problemset/problem/2283/A) | basic | 15 Dec 2026 | 10:32 pm |
+| 71 | [A. Numbers on the Board](./Codeforces/Easy/A.%20Numbers%20on%20the%20Board) | [Codeforces](https://codeforces.com/problemset/problem/2283/A) | Easy | 15 Dec 2026 | 10:33 pm |
