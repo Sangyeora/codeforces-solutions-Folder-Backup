@@ -1,11 +1,11 @@
 {
-  "totalSolved": 72,
+  "totalSolved": 73,
   "currentStreak": 1,
   "maxStreak": 16,
   "lastSyncDate": "2026-12-15",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
-    "easy": 38,
+    "easy": 39,
     "medium": 25,
     "hard": 5,
     "basic": 4
@@ -82,7 +82,8 @@
     "Codeforces_A._Creating_Abbreviations": true,
     "Codeforces_2258A._Odd_Eraser": true,
     "Codeforces_2283A_-_Numbers_on_the_Board": true,
-    "Codeforces_A._Numbers_on_the_Board": true
+    "Codeforces_A._Numbers_on_the_Board": true,
+    "LeetCode_Longest_Common_Prefix": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -110,10 +111,11 @@
     "2026-12-10": 3,
     "2026-12-11": 2,
     "2026-12-12": 1,
-    "2026-12-15": 2
+    "2026-12-15": 3
   },
   "todayProblems": [
     "2283A - Numbers on the Board",
-    "A. Numbers on the Board"
+    "A. Numbers on the Board",
+    "Longest Common Prefix"
   ]
 }
