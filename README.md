@@ -73,3 +73,4 @@
 | 71 | [A. Numbers on the Board](./Codeforces/Easy/A.%20Numbers%20on%20the%20Board) | [Codeforces](https://codeforces.com/problemset/problem/2283/A) | Easy | 15 Dec 2026 | 10:33 pm |
 | 72 | [Longest Common Prefix](./LeetCode/Easy/Longest%20Common%20Prefix) | [LeetCode](https://leetcode.com/problems/longest-common-prefix/) | Easy | 15 Dec 2026 | 10:34 pm |
 | 73 | [2295A. Keys and Lockers](./Codeforces/Easy/2295A.%20Keys%20and%20Lockers) | [Codeforces](https://codeforces.com/problemset/problem/2295/A) | Easy | 16 Dec 2026 | 11:50 pm |
+| 74 | [3Sum](./LeetCode/Medium/3Sum) | [LeetCode](https://leetcode.com/problems/3sum/) | Medium | 16 Dec 2026 | 11:52 pm |
