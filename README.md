@@ -77,3 +77,4 @@
 | 75 | [2295A - Keys and Lockers](./Codeforces/basic/2295A%20-%20Keys%20and%20Lockers) | [Codeforces](https://codeforces.com/problemset/problem/2295/A) | basic | 17 Dec 2026 | 10:08 pm |
 | 76 | [2294A. Domino String](./LeetCode/Medium/2294A.%20Domino%20String) | [LeetCode](https://codeforces.com/problemset/problem/2294/A) | Medium | 17 Dec 2026 | 10:09 pm |
 | 77 | [3Sum Closest](./LeetCode/Medium/3Sum%20Closest) | [LeetCode](https://leetcode.com/problems/3sum-closest/) | Medium | 17 Dec 2026 | 10:16 pm |
+| 78 | [16. 3Sum Closest](./LeetCode/Medium/16.%203Sum%20Closest) | [LeetCode](https://leetcode.com/problems/3sum-closest/description/) | Medium | 17 Dec 2026 | 10:17 pm |
