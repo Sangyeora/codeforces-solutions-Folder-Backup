@@ -1,14 +1,14 @@
 {
-  "totalSolved": 75,
-  "currentStreak": 2,
+  "totalSolved": 76,
+  "currentStreak": 3,
   "maxStreak": 16,
-  "lastSyncDate": "2026-12-16",
-  "todayCount": 2,
+  "lastSyncDate": "2026-12-17",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 40,
     "medium": 26,
     "hard": 5,
-    "basic": 4
+    "basic": 5
   },
   "syncedProblems": {
     "Codeforces_Chips": true,
@@ -85,7 +85,8 @@
     "Codeforces_A._Numbers_on_the_Board": true,
     "LeetCode_Longest_Common_Prefix": true,
     "Codeforces_2295A._Keys_and_Lockers": true,
-    "LeetCode_3Sum": true
+    "LeetCode_3Sum": true,
+    "Codeforces_2295A_-_Keys_and_Lockers": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -114,10 +115,10 @@
     "2026-12-11": 2,
     "2026-12-12": 1,
     "2026-12-15": 3,
-    "2026-12-16": 2
+    "2026-12-16": 2,
+    "2026-12-17": 1
   },
   "todayProblems": [
-    "2295A. Keys and Lockers",
-    "3Sum"
+    "2295A - Keys and Lockers"
   ]
 }
