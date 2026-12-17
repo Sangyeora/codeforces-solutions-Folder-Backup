@@ -1,12 +1,12 @@
 {
-  "totalSolved": 76,
+  "totalSolved": 77,
   "currentStreak": 3,
   "maxStreak": 16,
   "lastSyncDate": "2026-12-17",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 40,
-    "medium": 26,
+    "medium": 27,
     "hard": 5,
     "basic": 5
   },
@@ -86,7 +86,8 @@
     "LeetCode_Longest_Common_Prefix": true,
     "Codeforces_2295A._Keys_and_Lockers": true,
     "LeetCode_3Sum": true,
-    "Codeforces_2295A_-_Keys_and_Lockers": true
+    "Codeforces_2295A_-_Keys_and_Lockers": true,
+    "LeetCode_2294A._Domino_String": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -116,9 +117,10 @@
     "2026-12-12": 1,
     "2026-12-15": 3,
     "2026-12-16": 2,
-    "2026-12-17": 1
+    "2026-12-17": 2
   },
   "todayProblems": [
-    "2295A - Keys and Lockers"
+    "2295A - Keys and Lockers",
+    "2294A. Domino String"
   ]
 }
