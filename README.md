@@ -79,3 +79,4 @@
 | 77 | [3Sum Closest](./LeetCode/Medium/3Sum%20Closest) | [LeetCode](https://leetcode.com/problems/3sum-closest/) | Medium | 17 Dec 2026 | 10:16 pm |
 | 78 | [16. 3Sum Closest](./LeetCode/Medium/16.%203Sum%20Closest) | [LeetCode](https://leetcode.com/problems/3sum-closest/description/) | Medium | 17 Dec 2026 | 10:17 pm |
 | 79 | [2254A. Riptide](./Codeforces/Easy/2254A.%20Riptide) | [Codeforces](https://codeforces.com/problemset/problem/2254/A) | Easy | 18 Dec 2026 | 11:08 pm |
+| 80 | [17. Letter Combinations of a Phone Number](./LeetCode/Medium/17.%20Letter%20Combinations%20of%20a%20Phone%20Number) | [LeetCode](https://leetcode.com/problems/letter-combinations-of-a-phone-number/description/) | Medium | 18 Dec 2026 | 11:11 pm |

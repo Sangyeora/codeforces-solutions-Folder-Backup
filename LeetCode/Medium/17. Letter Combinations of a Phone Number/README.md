@@ -1,0 +1,21 @@
+# 17. Letter Combinations of a Phone Number
+
+## Difficulty: Medium
+
+## Platform: LeetCode
+
+## Problem Link
+[View Problem](https://leetcode.com/problems/letter-combinations-of-a-phone-number/description/)
+
+## Solved On
+18 Dec 2026 at 11:11 pm
+
+Given a string containing digits from 2-9 inclusive, return all possible letter combinations that the number could represent. Return the answer in any order.
+
+A mapping of digits to letters (just like on the telephone buttons) is given below. Note that 1 does not map to any letters.
+
+## My Notes / Approach:
+Constraints:
+
+1 <= digits.length <= 4
+digits[i] is a digit in the range ['2', '9'].
