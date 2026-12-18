@@ -1,12 +1,12 @@
 {
-  "totalSolved": 81,
+  "totalSolved": 82,
   "currentStreak": 4,
   "maxStreak": 16,
   "lastSyncDate": "2026-12-18",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 41,
-    "medium": 30,
+    "medium": 31,
     "hard": 5,
     "basic": 5
   },
@@ -91,7 +91,8 @@
     "LeetCode_3Sum_Closest": true,
     "LeetCode_16._3Sum_Closest": true,
     "Codeforces_2254A._Riptide": true,
-    "LeetCode_17._Letter_Combinations_of_a_Phone_Number": true
+    "LeetCode_17._Letter_Combinations_of_a_Phone_Number": true,
+    "LeetCode_Letter_Combinations_of_a_Phone_Number": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -122,10 +123,11 @@
     "2026-12-15": 3,
     "2026-12-16": 2,
     "2026-12-17": 4,
-    "2026-12-18": 2
+    "2026-12-18": 3
   },
   "todayProblems": [
     "2254A. Riptide",
-    "17. Letter Combinations of a Phone Number"
+    "17. Letter Combinations of a Phone Number",
+    "Letter Combinations of a Phone Number"
   ]
 }
