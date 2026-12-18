@@ -78,3 +78,4 @@
 | 76 | [2294A. Domino String](./LeetCode/Medium/2294A.%20Domino%20String) | [LeetCode](https://codeforces.com/problemset/problem/2294/A) | Medium | 17 Dec 2026 | 10:09 pm |
 | 77 | [3Sum Closest](./LeetCode/Medium/3Sum%20Closest) | [LeetCode](https://leetcode.com/problems/3sum-closest/) | Medium | 17 Dec 2026 | 10:16 pm |
 | 78 | [16. 3Sum Closest](./LeetCode/Medium/16.%203Sum%20Closest) | [LeetCode](https://leetcode.com/problems/3sum-closest/description/) | Medium | 17 Dec 2026 | 10:17 pm |
+| 79 | [2254A. Riptide](./Codeforces/Easy/2254A.%20Riptide) | [Codeforces](https://codeforces.com/problemset/problem/2254/A) | Easy | 18 Dec 2026 | 11:08 pm |
