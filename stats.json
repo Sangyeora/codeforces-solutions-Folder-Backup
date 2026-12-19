@@ -1,12 +1,12 @@
 {
-  "totalSolved": 83,
+  "totalSolved": 84,
   "currentStreak": 5,
   "maxStreak": 16,
   "lastSyncDate": "2026-12-19",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 41,
-    "medium": 32,
+    "medium": 33,
     "hard": 5,
     "basic": 5
   },
@@ -93,7 +93,8 @@
     "Codeforces_2254A._Riptide": true,
     "LeetCode_17._Letter_Combinations_of_a_Phone_Number": true,
     "LeetCode_Letter_Combinations_of_a_Phone_Number": true,
-    "LeetCode_4Sum": true
+    "LeetCode_4Sum": true,
+    "LeetCode_18._4Sum": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -125,9 +126,10 @@
     "2026-12-16": 2,
     "2026-12-17": 4,
     "2026-12-18": 3,
-    "2026-12-19": 1
+    "2026-12-19": 2
   },
   "todayProblems": [
-    "4Sum"
+    "4Sum",
+    "18. 4Sum"
   ]
 }

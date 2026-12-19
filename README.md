@@ -82,3 +82,4 @@
 | 80 | [17. Letter Combinations of a Phone Number](./LeetCode/Medium/17.%20Letter%20Combinations%20of%20a%20Phone%20Number) | [LeetCode](https://leetcode.com/problems/letter-combinations-of-a-phone-number/description/) | Medium | 18 Dec 2026 | 11:11 pm |
 | 81 | [Letter Combinations of a Phone Number](./LeetCode/Medium/Letter%20Combinations%20of%20a%20Phone%20Number) | [LeetCode](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | 18 Dec 2026 | 11:11 pm |
 | 82 | [4Sum](./LeetCode/Medium/4Sum) | [LeetCode](https://leetcode.com/problems/4sum/) | Medium | 19 Dec 2026 | 11:24 pm |
+| 83 | [18. 4Sum](./LeetCode/Medium/18.%204Sum) | [LeetCode](https://leetcode.com/problems/4sum/description/) | Medium | 19 Dec 2026 | 11:24 pm |
