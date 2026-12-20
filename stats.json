@@ -1,11 +1,11 @@
 {
-  "totalSolved": 85,
-  "currentStreak": 5,
+  "totalSolved": 86,
+  "currentStreak": 6,
   "maxStreak": 16,
-  "lastSyncDate": "2026-12-19",
-  "todayCount": 3,
+  "lastSyncDate": "2026-12-20",
+  "todayCount": 1,
   "difficultyCounts": {
-    "easy": 42,
+    "easy": 43,
     "medium": 33,
     "hard": 5,
     "basic": 5
@@ -95,7 +95,8 @@
     "LeetCode_Letter_Combinations_of_a_Phone_Number": true,
     "LeetCode_4Sum": true,
     "LeetCode_18._4Sum": true,
-    "Codeforces_2293A._Sticky_Key": true
+    "Codeforces_2293A._Sticky_Key": true,
+    "Codeforces_2292A._Picnic_for_Two": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -127,11 +128,10 @@
     "2026-12-16": 2,
     "2026-12-17": 4,
     "2026-12-18": 3,
-    "2026-12-19": 3
+    "2026-12-19": 3,
+    "2026-12-20": 1
   },
   "todayProblems": [
-    "4Sum",
-    "18. 4Sum",
-    "2293A. Sticky Key"
+    "2292A. Picnic for Two"
   ]
 }

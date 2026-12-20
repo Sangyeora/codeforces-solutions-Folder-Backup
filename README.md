@@ -84,3 +84,4 @@
 | 82 | [4Sum](./LeetCode/Medium/4Sum) | [LeetCode](https://leetcode.com/problems/4sum/) | Medium | 19 Dec 2026 | 11:24 pm |
 | 83 | [18. 4Sum](./LeetCode/Medium/18.%204Sum) | [LeetCode](https://leetcode.com/problems/4sum/description/) | Medium | 19 Dec 2026 | 11:24 pm |
 | 84 | [2293A. Sticky Key](./Codeforces/Easy/2293A.%20Sticky%20Key) | [Codeforces](https://codeforces.com/problemset/problem/2293/A) | Easy | 19 Dec 2026 | 11:25 pm |
+| 85 | [2292A. Picnic for Two](./Codeforces/Easy/2292A.%20Picnic%20for%20Two) | [Codeforces](https://codeforces.com/problemset/problem/2292/A) | Easy | 20 Dec 2026 | 10:45 pm |
