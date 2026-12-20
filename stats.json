@@ -1,12 +1,12 @@
 {
-  "totalSolved": 87,
+  "totalSolved": 88,
   "currentStreak": 6,
   "maxStreak": 16,
   "lastSyncDate": "2026-12-20",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 43,
-    "medium": 34,
+    "medium": 35,
     "hard": 5,
     "basic": 5
   },
@@ -97,7 +97,8 @@
     "LeetCode_18._4Sum": true,
     "Codeforces_2293A._Sticky_Key": true,
     "Codeforces_2292A._Picnic_for_Two": true,
-    "LeetCode_Remove_Nth_Node_From_End_of_List": true
+    "LeetCode_Remove_Nth_Node_From_End_of_List": true,
+    "Codeforces_19._Remove_Nth_Node_From_End_of_List": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -130,10 +131,11 @@
     "2026-12-17": 4,
     "2026-12-18": 3,
     "2026-12-19": 3,
-    "2026-12-20": 2
+    "2026-12-20": 3
   },
   "todayProblems": [
     "2292A. Picnic for Two",
-    "Remove Nth Node From End of List"
+    "Remove Nth Node From End of List",
+    "19. Remove Nth Node From End of List"
   ]
 }
