@@ -1,14 +1,14 @@
 {
-  "totalSolved": 94,
+  "totalSolved": 95,
   "currentStreak": 1,
   "maxStreak": 16,
   "lastSyncDate": "2026-12-22",
-  "todayCount": 6,
+  "todayCount": 7,
   "difficultyCounts": {
     "easy": 43,
     "medium": 35,
     "hard": 5,
-    "basic": 11
+    "basic": 12
   },
   "syncedProblems": {
     "Codeforces_Chips": true,
@@ -104,7 +104,8 @@
     "Codeforces_2293A_-_Sticky_Key": true,
     "Codeforces_2254A_-_Riptide": true,
     "Codeforces_2294A_-_Domino_String": true,
-    "Codeforces_378A_-_Playing_with_Dice": true
+    "Codeforces_378A_-_Playing_with_Dice": true,
+    "Codeforces_2258A_-_Odd_Eraser": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -138,7 +139,7 @@
     "2026-12-18": 3,
     "2026-12-19": 3,
     "2026-12-20": 3,
-    "2026-12-22": 6
+    "2026-12-22": 7
   },
   "todayProblems": [
     "2257B - Gigantomachy",
@@ -146,6 +147,7 @@
     "2293A - Sticky Key",
     "2254A - Riptide",
     "2294A - Domino String",
-    "378A - Playing with Dice"
+    "378A - Playing with Dice",
+    "2258A - Odd Eraser"
   ]
 }
