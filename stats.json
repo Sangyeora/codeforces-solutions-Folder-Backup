@@ -1,14 +1,14 @@
 {
-  "totalSolved": 102,
+  "totalSolved": 103,
   "currentStreak": 1,
   "maxStreak": 16,
   "lastSyncDate": "2026-12-22",
-  "todayCount": 14,
+  "todayCount": 15,
   "difficultyCounts": {
     "easy": 43,
     "medium": 35,
     "hard": 5,
-    "basic": 19
+    "basic": 20
   },
   "syncedProblems": {
     "Codeforces_Chips": true,
@@ -112,7 +112,8 @@
     "Codeforces_59A_-_Word": true,
     "Codeforces_2245A_-_Who_Watches_the_Watchpig": true,
     "Codeforces_2238B_-_Crimson_Triples": true,
-    "Codeforces_2246B_-_ezraft_and_Array": true
+    "Codeforces_2246B_-_ezraft_and_Array": true,
+    "Codeforces_2238A_-_Another_Puzzle_from_Papyrus": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -146,7 +147,7 @@
     "2026-12-18": 3,
     "2026-12-19": 3,
     "2026-12-20": 3,
-    "2026-12-22": 14
+    "2026-12-22": 15
   },
   "todayProblems": [
     "2257B - Gigantomachy",
@@ -162,6 +163,7 @@
     "59A - Word",
     "2245A - Who Watches the Watchpig",
     "2238B - Crimson Triples",
-    "2246B - ezraft and Array"
+    "2246B - ezraft and Array",
+    "2238A - Another Puzzle from Papyrus"
   ]
 }
