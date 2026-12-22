@@ -1,0 +1,29 @@
+import sys
+
+def solve():
+    input_data = sys.stdin.read().split()
+    if not input_data:
+        return
+    
+    a = int(input_data[0])
+    b = int(input_data[1])
+    
+    wins_a = 0
+    draws = 0
+    wins_b = 0
+    
+    for x in range(1, 7):
+        dist_a = abs(a - x)
+        dist_b = abs(b - x)
+        
+        if dist_a < dist_b:
+            wins_a += 1
+        elif dist_a > dist_b:
+            wins_b += 1
+        else:
+            draws += 1
+            
+    print(f"{wins_a} {draws} {wins_b}")
+
+if __name__ == '__main__':
+    solve()

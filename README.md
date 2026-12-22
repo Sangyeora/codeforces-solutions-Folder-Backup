@@ -92,3 +92,4 @@
 | 90 | [2293A - Sticky Key](./Codeforces/basic/2293A%20-%20Sticky%20Key) | [Codeforces](https://codeforces.com/problemset/problem/2293/A) | basic | 22 Dec 2026 | 10:44 pm |
 | 91 | [2254A - Riptide](./Codeforces/basic/2254A%20-%20Riptide) | [Codeforces](https://codeforces.com/problemset/problem/2254/A) | basic | 22 Dec 2026 | 10:44 pm |
 | 92 | [2294A - Domino String](./Codeforces/basic/2294A%20-%20Domino%20String) | [Codeforces](https://codeforces.com/problemset/problem/2294/A) | basic | 22 Dec 2026 | 10:44 pm |
+| 93 | [378A - Playing with Dice](./Codeforces/basic/378A%20-%20Playing%20with%20Dice) | [Codeforces](https://codeforces.com/problemset/problem/378/A) | basic | 22 Dec 2026 | 10:44 pm |
