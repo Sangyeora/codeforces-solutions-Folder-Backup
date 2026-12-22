@@ -89,3 +89,4 @@
 | 87 | [19. Remove Nth Node From End of List](./Codeforces/Medium/19.%20Remove%20Nth%20Node%20From%20End%20of%20List) | [Codeforces](https://leetcode.com/problems/remove-nth-node-from-end-of-list/description/) | Medium | 20 Dec 2026 | 10:48 pm |
 | 88 | [2257B - Gigantomachy](./Codeforces/basic/2257B%20-%20Gigantomachy) | [Codeforces](https://codeforces.com/problemset/problem/2257/B) | basic | 22 Dec 2026 | 10:44 pm |
 | 89 | [2292A - Picnic for Two](./Codeforces/basic/2292A%20-%20Picnic%20for%20Two) | [Codeforces](https://codeforces.com/problemset/problem/2292/A) | basic | 22 Dec 2026 | 10:44 pm |
+| 90 | [2293A - Sticky Key](./Codeforces/basic/2293A%20-%20Sticky%20Key) | [Codeforces](https://codeforces.com/problemset/problem/2293/A) | basic | 22 Dec 2026 | 10:44 pm |
