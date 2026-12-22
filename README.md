@@ -104,3 +104,4 @@
 | 102 | [2238A - Another Puzzle from Papyrus](./Codeforces/basic/2238A%20-%20Another%20Puzzle%20from%20Papyrus) | [Codeforces](https://codeforces.com/problemset/problem/2238/A) | basic | 22 Dec 2026 | 10:45 pm |
 | 103 | [2247B - Yet Another Constructive](./Codeforces/basic/2247B%20-%20Yet%20Another%20Constructive) | [Codeforces](https://codeforces.com/problemset/problem/2247/B) | basic | 22 Dec 2026 | 10:45 pm |
 | 104 | [2255A - Hot Potatoes at the Fairy Warehouse](./Codeforces/basic/2255A%20-%20Hot%20Potatoes%20at%20the%20Fairy%20Warehouse) | [Codeforces](https://codeforces.com/problemset/problem/2255/A) | basic | 22 Dec 2026 | 10:45 pm |
+| 105 | [2254B - Evanescent](./Codeforces/basic/2254B%20-%20Evanescent) | [Codeforces](https://codeforces.com/problemset/problem/2254/B) | basic | 22 Dec 2026 | 10:45 pm |
