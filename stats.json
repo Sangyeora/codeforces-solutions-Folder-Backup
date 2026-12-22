@@ -1,14 +1,14 @@
 {
-  "totalSolved": 107,
+  "totalSolved": 108,
   "currentStreak": 1,
   "maxStreak": 16,
   "lastSyncDate": "2026-12-22",
-  "todayCount": 19,
+  "todayCount": 20,
   "difficultyCounts": {
     "easy": 43,
     "medium": 35,
     "hard": 5,
-    "basic": 24
+    "basic": 25
   },
   "syncedProblems": {
     "Codeforces_Chips": true,
@@ -117,7 +117,8 @@
     "Codeforces_2247B_-_Yet_Another_Constructive": true,
     "Codeforces_2255A_-_Hot_Potatoes_at_the_Fairy_Warehouse": true,
     "Codeforces_2254B_-_Evanescent": true,
-    "Codeforces_2256A_-_Three_Numbers_on_the_Blackboard": true
+    "Codeforces_2256A_-_Three_Numbers_on_the_Blackboard": true,
+    "Codeforces_17A_-_Noldbach_problem": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -151,7 +152,7 @@
     "2026-12-18": 3,
     "2026-12-19": 3,
     "2026-12-20": 3,
-    "2026-12-22": 19
+    "2026-12-22": 20
   },
   "todayProblems": [
     "2257B - Gigantomachy",
@@ -172,6 +173,7 @@
     "2247B - Yet Another Constructive",
     "2255A - Hot Potatoes at the Fairy Warehouse",
     "2254B - Evanescent",
-    "2256A - Three Numbers on the Blackboard"
+    "2256A - Three Numbers on the Blackboard",
+    "17A - Noldbach problem"
   ]
 }
