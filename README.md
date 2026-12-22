@@ -112,3 +112,4 @@
 | 110 | [2211A - Antimedian Deletion](./Codeforces/basic/2211A%20-%20Antimedian%20Deletion) | [Codeforces](https://codeforces.com/problemset/problem/2211/A) | basic | 22 Dec 2026 | 10:46 pm |
 | 111 | [2211A. Antimedian Deletion](./Codeforces/Easy/2211A.%20Antimedian%20Deletion) | [Codeforces](https://codeforces.com/problemset/problem/2211/A) | Easy | 22 Dec 2026 | 10:47 pm |
 | 112 | [20. Valid Parentheses](./LeetCode/Easy/20.%20Valid%20Parentheses) | [LeetCode](https://leetcode.com/problems/valid-parentheses/description/) | Easy | 22 Dec 2026 | 10:49 pm |
+| 113 | [2257B. Gigantomachy](./Codeforces/Easy/2257B.%20Gigantomachy) | [Codeforces](https://codeforces.com/contest/2257/problem/B) | Easy | 22 Dec 2026 | 10:50 pm |
