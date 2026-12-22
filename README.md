@@ -105,3 +105,4 @@
 | 103 | [2247B - Yet Another Constructive](./Codeforces/basic/2247B%20-%20Yet%20Another%20Constructive) | [Codeforces](https://codeforces.com/problemset/problem/2247/B) | basic | 22 Dec 2026 | 10:45 pm |
 | 104 | [2255A - Hot Potatoes at the Fairy Warehouse](./Codeforces/basic/2255A%20-%20Hot%20Potatoes%20at%20the%20Fairy%20Warehouse) | [Codeforces](https://codeforces.com/problemset/problem/2255/A) | basic | 22 Dec 2026 | 10:45 pm |
 | 105 | [2254B - Evanescent](./Codeforces/basic/2254B%20-%20Evanescent) | [Codeforces](https://codeforces.com/problemset/problem/2254/B) | basic | 22 Dec 2026 | 10:45 pm |
+| 106 | [2256A - Three Numbers on the Blackboard](./Codeforces/basic/2256A%20-%20Three%20Numbers%20on%20the%20Blackboard) | [Codeforces](https://codeforces.com/problemset/problem/2256/A) | basic | 22 Dec 2026 | 10:45 pm |
