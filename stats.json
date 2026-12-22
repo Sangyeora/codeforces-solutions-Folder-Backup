@@ -1,14 +1,14 @@
 {
-  "totalSolved": 104,
+  "totalSolved": 105,
   "currentStreak": 1,
   "maxStreak": 16,
   "lastSyncDate": "2026-12-22",
-  "todayCount": 16,
+  "todayCount": 17,
   "difficultyCounts": {
     "easy": 43,
     "medium": 35,
     "hard": 5,
-    "basic": 21
+    "basic": 22
   },
   "syncedProblems": {
     "Codeforces_Chips": true,
@@ -114,7 +114,8 @@
     "Codeforces_2238B_-_Crimson_Triples": true,
     "Codeforces_2246B_-_ezraft_and_Array": true,
     "Codeforces_2238A_-_Another_Puzzle_from_Papyrus": true,
-    "Codeforces_2247B_-_Yet_Another_Constructive": true
+    "Codeforces_2247B_-_Yet_Another_Constructive": true,
+    "Codeforces_2255A_-_Hot_Potatoes_at_the_Fairy_Warehouse": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -148,7 +149,7 @@
     "2026-12-18": 3,
     "2026-12-19": 3,
     "2026-12-20": 3,
-    "2026-12-22": 16
+    "2026-12-22": 17
   },
   "todayProblems": [
     "2257B - Gigantomachy",
@@ -166,6 +167,7 @@
     "2238B - Crimson Triples",
     "2246B - ezraft and Array",
     "2238A - Another Puzzle from Papyrus",
-    "2247B - Yet Another Constructive"
+    "2247B - Yet Another Constructive",
+    "2255A - Hot Potatoes at the Fairy Warehouse"
   ]
 }
