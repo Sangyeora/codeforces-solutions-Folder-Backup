@@ -102,3 +102,4 @@
 | 100 | [2238B - Crimson Triples](./Codeforces/basic/2238B%20-%20Crimson%20Triples) | [Codeforces](https://codeforces.com/problemset/problem/2238/B) | basic | 22 Dec 2026 | 10:45 pm |
 | 101 | [2246B - ezraft and Array](./Codeforces/basic/2246B%20-%20ezraft%20and%20Array) | [Codeforces](https://codeforces.com/problemset/problem/2246/B) | basic | 22 Dec 2026 | 10:45 pm |
 | 102 | [2238A - Another Puzzle from Papyrus](./Codeforces/basic/2238A%20-%20Another%20Puzzle%20from%20Papyrus) | [Codeforces](https://codeforces.com/problemset/problem/2238/A) | basic | 22 Dec 2026 | 10:45 pm |
+| 103 | [2247B - Yet Another Constructive](./Codeforces/basic/2247B%20-%20Yet%20Another%20Constructive) | [Codeforces](https://codeforces.com/problemset/problem/2247/B) | basic | 22 Dec 2026 | 10:45 pm |
