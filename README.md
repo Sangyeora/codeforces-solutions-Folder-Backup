@@ -94,3 +94,4 @@
 | 92 | [2294A - Domino String](./Codeforces/basic/2294A%20-%20Domino%20String) | [Codeforces](https://codeforces.com/problemset/problem/2294/A) | basic | 22 Dec 2026 | 10:44 pm |
 | 93 | [378A - Playing with Dice](./Codeforces/basic/378A%20-%20Playing%20with%20Dice) | [Codeforces](https://codeforces.com/problemset/problem/378/A) | basic | 22 Dec 2026 | 10:44 pm |
 | 94 | [2258A - Odd Eraser](./Codeforces/basic/2258A%20-%20Odd%20Eraser) | [Codeforces](https://codeforces.com/problemset/problem/2258/A) | basic | 22 Dec 2026 | 10:44 pm |
+| 95 | [2257A - Creating Abbreviations](./Codeforces/basic/2257A%20-%20Creating%20Abbreviations) | [Codeforces](https://codeforces.com/problemset/problem/2257/A) | basic | 22 Dec 2026 | 10:44 pm |
