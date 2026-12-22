@@ -1,14 +1,14 @@
 {
-  "totalSolved": 109,
+  "totalSolved": 110,
   "currentStreak": 1,
   "maxStreak": 16,
   "lastSyncDate": "2026-12-22",
-  "todayCount": 21,
+  "todayCount": 22,
   "difficultyCounts": {
     "easy": 43,
     "medium": 35,
     "hard": 5,
-    "basic": 26
+    "basic": 27
   },
   "syncedProblems": {
     "Codeforces_Chips": true,
@@ -119,7 +119,8 @@
     "Codeforces_2254B_-_Evanescent": true,
     "Codeforces_2256A_-_Three_Numbers_on_the_Blackboard": true,
     "Codeforces_17A_-_Noldbach_problem": true,
-    "Codeforces_2253A_-_The_Best_Card": true
+    "Codeforces_2253A_-_The_Best_Card": true,
+    "Codeforces_46A_-_Ball_Game": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -153,7 +154,7 @@
     "2026-12-18": 3,
     "2026-12-19": 3,
     "2026-12-20": 3,
-    "2026-12-22": 21
+    "2026-12-22": 22
   },
   "todayProblems": [
     "2257B - Gigantomachy",
@@ -176,6 +177,7 @@
     "2254B - Evanescent",
     "2256A - Three Numbers on the Blackboard",
     "17A - Noldbach problem",
-    "2253A - The Best Card"
+    "2253A - The Best Card",
+    "46A - Ball Game"
   ]
 }

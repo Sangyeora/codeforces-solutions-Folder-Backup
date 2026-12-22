@@ -108,3 +108,4 @@
 | 106 | [2256A - Three Numbers on the Blackboard](./Codeforces/basic/2256A%20-%20Three%20Numbers%20on%20the%20Blackboard) | [Codeforces](https://codeforces.com/problemset/problem/2256/A) | basic | 22 Dec 2026 | 10:45 pm |
 | 107 | [17A - Noldbach problem](./Codeforces/basic/17A%20-%20Noldbach%20problem) | [Codeforces](https://codeforces.com/problemset/problem/17/A) | basic | 22 Dec 2026 | 10:45 pm |
 | 108 | [2253A - The Best Card](./Codeforces/basic/2253A%20-%20The%20Best%20Card) | [Codeforces](https://codeforces.com/problemset/problem/2253/A) | basic | 22 Dec 2026 | 10:45 pm |
+| 109 | [46A - Ball Game](./Codeforces/basic/46A%20-%20Ball%20Game) | [Codeforces](https://codeforces.com/problemset/problem/46/A) | basic | 22 Dec 2026 | 10:45 pm |
