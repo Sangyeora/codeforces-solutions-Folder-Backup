@@ -1,0 +1,14 @@
+# 2252A - Boss Fight
+
+## Difficulty: basic
+
+## Platform: Codeforces
+
+## Problem Link
+[View Problem](https://codeforces.com/problemset/problem/2252/A)
+
+## Solved On
+22 Dec 2026 at 10:44 pm
+
+## Codeforces Submission ID: 401216501
+**Language:** Python 3

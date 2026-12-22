@@ -96,3 +96,4 @@
 | 94 | [2258A - Odd Eraser](./Codeforces/basic/2258A%20-%20Odd%20Eraser) | [Codeforces](https://codeforces.com/problemset/problem/2258/A) | basic | 22 Dec 2026 | 10:44 pm |
 | 95 | [2257A - Creating Abbreviations](./Codeforces/basic/2257A%20-%20Creating%20Abbreviations) | [Codeforces](https://codeforces.com/problemset/problem/2257/A) | basic | 22 Dec 2026 | 10:44 pm |
 | 96 | [2284A2 - 15K4JR3B Hard Version](./Codeforces/basic/2284A2%20-%2015K4JR3B%20Hard%20Version) | [Codeforces](https://codeforces.com/problemset/problem/2284/A2) | basic | 22 Dec 2026 | 10:44 pm |
+| 97 | [2252A - Boss Fight](./Codeforces/basic/2252A%20-%20Boss%20Fight) | [Codeforces](https://codeforces.com/problemset/problem/2252/A) | basic | 22 Dec 2026 | 10:44 pm |
