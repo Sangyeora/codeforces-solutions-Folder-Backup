@@ -1,14 +1,14 @@
 {
-  "totalSolved": 92,
+  "totalSolved": 93,
   "currentStreak": 1,
   "maxStreak": 16,
   "lastSyncDate": "2026-12-22",
-  "todayCount": 4,
+  "todayCount": 5,
   "difficultyCounts": {
     "easy": 43,
     "medium": 35,
     "hard": 5,
-    "basic": 9
+    "basic": 10
   },
   "syncedProblems": {
     "Codeforces_Chips": true,
@@ -102,7 +102,8 @@
     "Codeforces_2257B_-_Gigantomachy": true,
     "Codeforces_2292A_-_Picnic_for_Two": true,
     "Codeforces_2293A_-_Sticky_Key": true,
-    "Codeforces_2254A_-_Riptide": true
+    "Codeforces_2254A_-_Riptide": true,
+    "Codeforces_2294A_-_Domino_String": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -136,12 +137,13 @@
     "2026-12-18": 3,
     "2026-12-19": 3,
     "2026-12-20": 3,
-    "2026-12-22": 4
+    "2026-12-22": 5
   },
   "todayProblems": [
     "2257B - Gigantomachy",
     "2292A - Picnic for Two",
     "2293A - Sticky Key",
-    "2254A - Riptide"
+    "2254A - Riptide",
+    "2294A - Domino String"
   ]
 }
