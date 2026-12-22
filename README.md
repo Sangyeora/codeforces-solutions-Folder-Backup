@@ -98,3 +98,4 @@
 | 96 | [2284A2 - 15K4JR3B Hard Version](./Codeforces/basic/2284A2%20-%2015K4JR3B%20Hard%20Version) | [Codeforces](https://codeforces.com/problemset/problem/2284/A2) | basic | 22 Dec 2026 | 10:44 pm |
 | 97 | [2252A - Boss Fight](./Codeforces/basic/2252A%20-%20Boss%20Fight) | [Codeforces](https://codeforces.com/problemset/problem/2252/A) | basic | 22 Dec 2026 | 10:44 pm |
 | 98 | [59A - Word](./Codeforces/basic/59A%20-%20Word) | [Codeforces](https://codeforces.com/problemset/problem/59/A) | basic | 22 Dec 2026 | 10:45 pm |
+| 99 | [2245A - Who Watches the Watchpig](./Codeforces/basic/2245A%20-%20Who%20Watches%20the%20Watchpig) | [Codeforces](https://codeforces.com/problemset/problem/2245/A) | basic | 22 Dec 2026 | 10:45 pm |
