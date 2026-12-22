@@ -1,14 +1,14 @@
 {
-  "totalSolved": 100,
+  "totalSolved": 101,
   "currentStreak": 1,
   "maxStreak": 16,
   "lastSyncDate": "2026-12-22",
-  "todayCount": 12,
+  "todayCount": 13,
   "difficultyCounts": {
     "easy": 43,
     "medium": 35,
     "hard": 5,
-    "basic": 17
+    "basic": 18
   },
   "syncedProblems": {
     "Codeforces_Chips": true,
@@ -110,7 +110,8 @@
     "Codeforces_2284A2_-_15K4JR3B_Hard_Version": true,
     "Codeforces_2252A_-_Boss_Fight": true,
     "Codeforces_59A_-_Word": true,
-    "Codeforces_2245A_-_Who_Watches_the_Watchpig": true
+    "Codeforces_2245A_-_Who_Watches_the_Watchpig": true,
+    "Codeforces_2238B_-_Crimson_Triples": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -144,7 +145,7 @@
     "2026-12-18": 3,
     "2026-12-19": 3,
     "2026-12-20": 3,
-    "2026-12-22": 12
+    "2026-12-22": 13
   },
   "todayProblems": [
     "2257B - Gigantomachy",
@@ -158,6 +159,7 @@
     "2284A2 - 15K4JR3B Hard Version",
     "2252A - Boss Fight",
     "59A - Word",
-    "2245A - Who Watches the Watchpig"
+    "2245A - Who Watches the Watchpig",
+    "2238B - Crimson Triples"
   ]
 }
