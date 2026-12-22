@@ -1,14 +1,14 @@
 {
-  "totalSolved": 98,
+  "totalSolved": 99,
   "currentStreak": 1,
   "maxStreak": 16,
   "lastSyncDate": "2026-12-22",
-  "todayCount": 10,
+  "todayCount": 11,
   "difficultyCounts": {
     "easy": 43,
     "medium": 35,
     "hard": 5,
-    "basic": 15
+    "basic": 16
   },
   "syncedProblems": {
     "Codeforces_Chips": true,
@@ -108,7 +108,8 @@
     "Codeforces_2258A_-_Odd_Eraser": true,
     "Codeforces_2257A_-_Creating_Abbreviations": true,
     "Codeforces_2284A2_-_15K4JR3B_Hard_Version": true,
-    "Codeforces_2252A_-_Boss_Fight": true
+    "Codeforces_2252A_-_Boss_Fight": true,
+    "Codeforces_59A_-_Word": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -142,7 +143,7 @@
     "2026-12-18": 3,
     "2026-12-19": 3,
     "2026-12-20": 3,
-    "2026-12-22": 10
+    "2026-12-22": 11
   },
   "todayProblems": [
     "2257B - Gigantomachy",
@@ -154,6 +155,7 @@
     "2258A - Odd Eraser",
     "2257A - Creating Abbreviations",
     "2284A2 - 15K4JR3B Hard Version",
-    "2252A - Boss Fight"
+    "2252A - Boss Fight",
+    "59A - Word"
   ]
 }
