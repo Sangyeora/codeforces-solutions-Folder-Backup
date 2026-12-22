@@ -100,3 +100,4 @@
 | 98 | [59A - Word](./Codeforces/basic/59A%20-%20Word) | [Codeforces](https://codeforces.com/problemset/problem/59/A) | basic | 22 Dec 2026 | 10:45 pm |
 | 99 | [2245A - Who Watches the Watchpig](./Codeforces/basic/2245A%20-%20Who%20Watches%20the%20Watchpig) | [Codeforces](https://codeforces.com/problemset/problem/2245/A) | basic | 22 Dec 2026 | 10:45 pm |
 | 100 | [2238B - Crimson Triples](./Codeforces/basic/2238B%20-%20Crimson%20Triples) | [Codeforces](https://codeforces.com/problemset/problem/2238/B) | basic | 22 Dec 2026 | 10:45 pm |
+| 101 | [2246B - ezraft and Array](./Codeforces/basic/2246B%20-%20ezraft%20and%20Array) | [Codeforces](https://codeforces.com/problemset/problem/2246/B) | basic | 22 Dec 2026 | 10:45 pm |
