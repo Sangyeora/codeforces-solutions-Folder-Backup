@@ -1,12 +1,12 @@
 {
-  "totalSolved": 117,
+  "totalSolved": 118,
   "currentStreak": 2,
   "maxStreak": 16,
   "lastSyncDate": "2026-12-23",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 48,
-    "medium": 36,
+    "medium": 37,
     "hard": 5,
     "basic": 28
   },
@@ -127,7 +127,8 @@
     "Codeforces_2257B._Gigantomachy": true,
     "LeetCode_Merge_Two_Sorted_Lists": true,
     "LeetCode_21._Merge_Two_Sorted_Lists": true,
-    "LeetCode_22._Generate_Parentheses": true
+    "LeetCode_22._Generate_Parentheses": true,
+    "Codeforces_2292B._Grapefruit_Juice": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -162,9 +163,10 @@
     "2026-12-19": 3,
     "2026-12-20": 3,
     "2026-12-22": 28,
-    "2026-12-23": 1
+    "2026-12-23": 2
   },
   "todayProblems": [
-    "22. Generate Parentheses"
+    "22. Generate Parentheses",
+    "2292B. Grapefruit Juice"
   ]
 }

@@ -116,3 +116,4 @@
 | 114 | [Merge Two Sorted Lists](./LeetCode/Easy/Merge%20Two%20Sorted%20Lists) | [LeetCode](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | 22 Dec 2026 | 10:55 pm |
 | 115 | [21. Merge Two Sorted Lists](./LeetCode/Easy/21.%20Merge%20Two%20Sorted%20Lists) | [LeetCode](https://leetcode.com/problems/merge-two-sorted-lists/description/) | Easy | 22 Dec 2026 | 10:56 pm |
 | 116 | [22. Generate Parentheses](./LeetCode/Medium/22.%20Generate%20Parentheses) | [LeetCode](https://leetcode.com/problems/generate-parentheses/) | Medium | 23 Dec 2026 | 11:05 pm |
+| 117 | [2292B. Grapefruit Juice](./Codeforces/Medium/2292B.%20Grapefruit%20Juice) | [Codeforces](https://codeforces.com/problemset/problem/2292/B) | Medium | 23 Dec 2026 | 11:09 pm |
