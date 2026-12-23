@@ -127,7 +127,7 @@
     "Codeforces_2257B._Gigantomachy": true,
     "LeetCode_Merge_Two_Sorted_Lists": true,
     "LeetCode_21._Merge_Two_Sorted_Lists": true,
-    "LeetCode_Generate_Parentheses": true
+    "LeetCode_22._Generate_Parentheses": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -165,6 +165,6 @@
     "2026-12-23": 1
   },
   "todayProblems": [
-    "Generate Parentheses"
+    "22. Generate Parentheses"
   ]
 }
