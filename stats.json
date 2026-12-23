@@ -1,12 +1,12 @@
 {
-  "totalSolved": 116,
-  "currentStreak": 1,
+  "totalSolved": 117,
+  "currentStreak": 2,
   "maxStreak": 16,
-  "lastSyncDate": "2026-12-22",
-  "todayCount": 28,
+  "lastSyncDate": "2026-12-23",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 48,
-    "medium": 35,
+    "medium": 36,
     "hard": 5,
     "basic": 28
   },
@@ -126,7 +126,8 @@
     "LeetCode_20._Valid_Parentheses": true,
     "Codeforces_2257B._Gigantomachy": true,
     "LeetCode_Merge_Two_Sorted_Lists": true,
-    "LeetCode_21._Merge_Two_Sorted_Lists": true
+    "LeetCode_21._Merge_Two_Sorted_Lists": true,
+    "LeetCode_Generate_Parentheses": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -160,36 +161,10 @@
     "2026-12-18": 3,
     "2026-12-19": 3,
     "2026-12-20": 3,
-    "2026-12-22": 28
+    "2026-12-22": 28,
+    "2026-12-23": 1
   },
   "todayProblems": [
-    "2257B - Gigantomachy",
-    "2292A - Picnic for Two",
-    "2293A - Sticky Key",
-    "2254A - Riptide",
-    "2294A - Domino String",
-    "378A - Playing with Dice",
-    "2258A - Odd Eraser",
-    "2257A - Creating Abbreviations",
-    "2284A2 - 15K4JR3B Hard Version",
-    "2252A - Boss Fight",
-    "59A - Word",
-    "2245A - Who Watches the Watchpig",
-    "2238B - Crimson Triples",
-    "2246B - ezraft and Array",
-    "2238A - Another Puzzle from Papyrus",
-    "2247B - Yet Another Constructive",
-    "2255A - Hot Potatoes at the Fairy Warehouse",
-    "2254B - Evanescent",
-    "2256A - Three Numbers on the Blackboard",
-    "17A - Noldbach problem",
-    "2253A - The Best Card",
-    "46A - Ball Game",
-    "2211A - Antimedian Deletion",
-    "2211A. Antimedian Deletion",
-    "20. Valid Parentheses",
-    "2257B. Gigantomachy",
-    "Merge Two Sorted Lists",
-    "21. Merge Two Sorted Lists"
+    "Generate Parentheses"
   ]
 }
