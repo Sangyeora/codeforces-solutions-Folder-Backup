@@ -119,3 +119,4 @@
 | 117 | [2292B. Grapefruit Juice](./Codeforces/Medium/2292B.%20Grapefruit%20Juice) | [Codeforces](https://codeforces.com/problemset/problem/2292/B) | Medium | 23 Dec 2026 | 11:09 pm |
 | 118 | [50A. Domino piling](./Codeforces/Easy/50A.%20Domino%20piling) | [Codeforces](https://codeforces.com/problemset/problem/50/A) | Easy | 25 Dec 2026 | 11:13 pm |
 | 119 | [34. Find First and Last Position of Element in Sorted Array](./LeetCode/Medium/34.%20Find%20First%20and%20Last%20Position%20of%20Element%20in%20Sorted%20Array) | [LeetCode](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/description/) | Medium | 25 Dec 2026 | 11:14 pm |
+| 120 | [Find First and Last Position of Element in Sorted Array](./LeetCode/Medium/Find%20First%20and%20Last%20Position%20of%20Element%20in%20Sorted%20Array) | [LeetCode](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Medium | 25 Dec 2026 | 11:15 pm |
