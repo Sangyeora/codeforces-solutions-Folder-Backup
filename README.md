@@ -122,3 +122,4 @@
 | 120 | [Find First and Last Position of Element in Sorted Array](./LeetCode/Medium/Find%20First%20and%20Last%20Position%20of%20Element%20in%20Sorted%20Array) | [LeetCode](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Medium | 25 Dec 2026 | 11:15 pm |
 | 121 | [Search Insert Position](./LeetCode/Easy/Search%20Insert%20Position) | [LeetCode](https://leetcode.com/problems/search-insert-position/) | Easy | 26 Dec 2026 | 11:02 pm |
 | 122 | [2234B. Palindrome, Twelve and Two Terms](./Codeforces/Easy/2234B.%20Palindrome%2C%20Twelve%20and%20Two%20Terms) | [Codeforces](https://codeforces.com/problemset/problem/2234/B) | Easy | 26 Dec 2026 | 11:02 pm |
+| 123 | [35. Search Insert Position](./LeetCode/Easy/35.%20Search%20Insert%20Position) | [LeetCode](https://leetcode.com/problems/search-insert-position/description/) | Easy | 26 Dec 2026 | 11:03 pm |
