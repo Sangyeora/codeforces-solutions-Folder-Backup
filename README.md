@@ -124,3 +124,4 @@
 | 122 | [2234B. Palindrome, Twelve and Two Terms](./Codeforces/Easy/2234B.%20Palindrome%2C%20Twelve%20and%20Two%20Terms) | [Codeforces](https://codeforces.com/problemset/problem/2234/B) | Easy | 26 Dec 2026 | 11:02 pm |
 | 123 | [35. Search Insert Position](./LeetCode/Easy/35.%20Search%20Insert%20Position) | [LeetCode](https://leetcode.com/problems/search-insert-position/description/) | Easy | 26 Dec 2026 | 11:03 pm |
 | 124 | [84A. Toy Army](./Codeforces/Easy/84A.%20Toy%20Army) | [Codeforces](https://codeforces.com/problemset/problem/84/A) | Easy | 28 Dec 2026 | 10:18 pm |
+| 125 | [Swap Nodes in Pairs](./LeetCode/Medium/Swap%20Nodes%20in%20Pairs) | [LeetCode](https://leetcode.com/problems/swap-nodes-in-pairs/) | Medium | 28 Dec 2026 | 10:18 pm |
