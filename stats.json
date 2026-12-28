@@ -1,11 +1,11 @@
 {
-  "totalSolved": 124,
-  "currentStreak": 2,
+  "totalSolved": 125,
+  "currentStreak": 1,
   "maxStreak": 16,
-  "lastSyncDate": "2026-12-26",
-  "todayCount": 3,
+  "lastSyncDate": "2026-12-28",
+  "todayCount": 1,
   "difficultyCounts": {
-    "easy": 52,
+    "easy": 53,
     "medium": 39,
     "hard": 5,
     "basic": 28
@@ -134,7 +134,8 @@
     "LeetCode_Find_First_and_Last_Position_of_Element_in_Sorted_Array": true,
     "LeetCode_Search_Insert_Position": true,
     "Codeforces_2234B._Palindrome,_Twelve_and_Two_Terms": true,
-    "LeetCode_35._Search_Insert_Position": true
+    "LeetCode_35._Search_Insert_Position": true,
+    "Codeforces_84A._Toy_Army": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -171,11 +172,10 @@
     "2026-12-22": 28,
     "2026-12-23": 2,
     "2026-12-25": 3,
-    "2026-12-26": 3
+    "2026-12-26": 3,
+    "2026-12-28": 1
   },
   "todayProblems": [
-    "Search Insert Position",
-    "2234B. Palindrome, Twelve and Two Terms",
-    "35. Search Insert Position"
+    "84A. Toy Army"
   ]
 }
