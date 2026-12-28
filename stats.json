@@ -1,12 +1,12 @@
 {
-  "totalSolved": 126,
+  "totalSolved": 127,
   "currentStreak": 1,
   "maxStreak": 16,
   "lastSyncDate": "2026-12-28",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 53,
-    "medium": 40,
+    "medium": 41,
     "hard": 5,
     "basic": 28
   },
@@ -136,7 +136,8 @@
     "Codeforces_2234B._Palindrome,_Twelve_and_Two_Terms": true,
     "LeetCode_35._Search_Insert_Position": true,
     "Codeforces_84A._Toy_Army": true,
-    "LeetCode_Swap_Nodes_in_Pairs": true
+    "LeetCode_Swap_Nodes_in_Pairs": true,
+    "LeetCode_24._Swap_Nodes_in_Pairs": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -174,10 +175,11 @@
     "2026-12-23": 2,
     "2026-12-25": 3,
     "2026-12-26": 3,
-    "2026-12-28": 2
+    "2026-12-28": 3
   },
   "todayProblems": [
     "84A. Toy Army",
-    "Swap Nodes in Pairs"
+    "Swap Nodes in Pairs",
+    "24. Swap Nodes in Pairs"
   ]
 }
