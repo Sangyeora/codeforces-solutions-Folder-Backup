@@ -128,3 +128,4 @@
 | 126 | [24. Swap Nodes in Pairs](./LeetCode/Medium/24.%20Swap%20Nodes%20in%20Pairs) | [LeetCode](https://leetcode.com/problems/swap-nodes-in-pairs/description/) | Medium | 28 Dec 2026 | 10:18 pm |
 | 127 | [A. 123-sequence](./Codeforces/Easy/A.%20123-sequence) | [Codeforces](https://codeforces.com/problemset/problem/52/A) | Easy | 29 Dec 2026 | 06:26 pm |
 | 128 | [Remove Duplicates from Sorted Array](./LeetCode/Easy/Remove%20Duplicates%20from%20Sorted%20Array) | [LeetCode](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | 29 Dec 2026 | 06:26 pm |
+| 129 | [26. Remove Duplicates from Sorted Array](./LeetCode/Easy/26.%20Remove%20Duplicates%20from%20Sorted%20Array) | [LeetCode](https://leetcode.com/problems/remove-duplicates-from-sorted-array/description/) | Easy | 29 Dec 2026 | 06:27 pm |
