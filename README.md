@@ -126,3 +126,4 @@
 | 124 | [84A. Toy Army](./Codeforces/Easy/84A.%20Toy%20Army) | [Codeforces](https://codeforces.com/problemset/problem/84/A) | Easy | 28 Dec 2026 | 10:18 pm |
 | 125 | [Swap Nodes in Pairs](./LeetCode/Medium/Swap%20Nodes%20in%20Pairs) | [LeetCode](https://leetcode.com/problems/swap-nodes-in-pairs/) | Medium | 28 Dec 2026 | 10:18 pm |
 | 126 | [24. Swap Nodes in Pairs](./LeetCode/Medium/24.%20Swap%20Nodes%20in%20Pairs) | [LeetCode](https://leetcode.com/problems/swap-nodes-in-pairs/description/) | Medium | 28 Dec 2026 | 10:18 pm |
+| 127 | [A. 123-sequence](./Codeforces/Easy/A.%20123-sequence) | [Codeforces](https://codeforces.com/problemset/problem/52/A) | Easy | 29 Dec 2026 | 06:26 pm |
