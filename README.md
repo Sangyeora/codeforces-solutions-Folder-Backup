@@ -129,3 +129,4 @@
 | 127 | [A. 123-sequence](./Codeforces/Easy/A.%20123-sequence) | [Codeforces](https://codeforces.com/problemset/problem/52/A) | Easy | 29 Dec 2026 | 06:26 pm |
 | 128 | [Remove Duplicates from Sorted Array](./LeetCode/Easy/Remove%20Duplicates%20from%20Sorted%20Array) | [LeetCode](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | 29 Dec 2026 | 06:26 pm |
 | 129 | [26. Remove Duplicates from Sorted Array](./LeetCode/Easy/26.%20Remove%20Duplicates%20from%20Sorted%20Array) | [LeetCode](https://leetcode.com/problems/remove-duplicates-from-sorted-array/description/) | Easy | 29 Dec 2026 | 06:27 pm |
+| 130 | [2305B. Stable Wall](./Codeforces/Easy/2305B.%20Stable%20Wall) | [Codeforces](https://codeforces.com/problemset/problem/2305/B) | Easy | 30 Dec 2026 | 11:38 pm |
