@@ -1,11 +1,11 @@
 {
-  "totalSolved": 132,
+  "totalSolved": 133,
   "currentStreak": 3,
   "maxStreak": 16,
   "lastSyncDate": "2026-12-30",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
-    "easy": 58,
+    "easy": 59,
     "medium": 41,
     "hard": 5,
     "basic": 28
@@ -142,7 +142,8 @@
     "LeetCode_Remove_Duplicates_from_Sorted_Array": true,
     "LeetCode_26._Remove_Duplicates_from_Sorted_Array": true,
     "Codeforces_2305B._Stable_Wall": true,
-    "LeetCode_Smallest_Index_With_Digit_Sum_Equal_to_Index": true
+    "LeetCode_Smallest_Index_With_Digit_Sum_Equal_to_Index": true,
+    "LeetCode_3550._Smallest_Index_With_Digit_Sum_Equal_to_Index": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -182,10 +183,11 @@
     "2026-12-26": 3,
     "2026-12-28": 3,
     "2026-12-29": 3,
-    "2026-12-30": 2
+    "2026-12-30": 3
   },
   "todayProblems": [
     "2305B. Stable Wall",
-    "Smallest Index With Digit Sum Equal to Index"
+    "Smallest Index With Digit Sum Equal to Index",
+    "3550. Smallest Index With Digit Sum Equal to Index"
   ]
 }
