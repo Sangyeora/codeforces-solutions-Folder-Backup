@@ -1,12 +1,12 @@
 {
-  "totalSolved": 134,
+  "totalSolved": 135,
   "currentStreak": 4,
   "maxStreak": 16,
   "lastSyncDate": "2026-12-31",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 59,
-    "medium": 42,
+    "medium": 43,
     "hard": 5,
     "basic": 28
   },
@@ -144,7 +144,8 @@
     "Codeforces_2305B._Stable_Wall": true,
     "LeetCode_Smallest_Index_With_Digit_Sum_Equal_to_Index": true,
     "LeetCode_3550._Smallest_Index_With_Digit_Sum_Equal_to_Index": true,
-    "LeetCode_Evaluate_the_Bracket_Pairs_of_a_String": true
+    "LeetCode_Evaluate_the_Bracket_Pairs_of_a_String": true,
+    "LeetCode_1807._Evaluate_the_Bracket_Pairs_of_a_String": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -185,9 +186,10 @@
     "2026-12-28": 3,
     "2026-12-29": 3,
     "2026-12-30": 3,
-    "2026-12-31": 1
+    "2026-12-31": 2
   },
   "todayProblems": [
-    "Evaluate the Bracket Pairs of a String"
+    "Evaluate the Bracket Pairs of a String",
+    "1807. Evaluate the Bracket Pairs of a String"
   ]
 }
