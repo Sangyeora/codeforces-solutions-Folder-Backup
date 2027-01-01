@@ -135,3 +135,4 @@
 | 133 | [Evaluate the Bracket Pairs of a String](./LeetCode/Medium/Evaluate%20the%20Bracket%20Pairs%20of%20a%20String) | [LeetCode](https://leetcode.com/problems/evaluate-the-bracket-pairs-of-a-string/) | Medium | 31 Dec 2026 | 09:47 pm |
 | 134 | [1807. Evaluate the Bracket Pairs of a String](./LeetCode/Medium/1807.%20Evaluate%20the%20Bracket%20Pairs%20of%20a%20String) | [LeetCode](https://leetcode.com/problems/evaluate-the-bracket-pairs-of-a-string/description/?envType=daily-question&envId=2026-09-23) | Medium | 31 Dec 2026 | 09:47 pm |
 | 135 | [2272A. Maximize One MEX](./Codeforces/Easy/2272A.%20Maximize%20One%20MEX) | [Codeforces](https://codeforces.com/problemset/problem/2272/A) | Easy | 31 Dec 2026 | 09:49 pm |
+| 136 | [2301A. Deletion Game](./Codeforces/Easy/2301A.%20Deletion%20Game) | [Codeforces](https://codeforces.com/problemset/problem/2301/A) | Easy | 01 Jan 2027 | 11:59 pm |

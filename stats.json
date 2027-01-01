@@ -1,11 +1,11 @@
 {
-  "totalSolved": 136,
-  "currentStreak": 4,
+  "totalSolved": 137,
+  "currentStreak": 5,
   "maxStreak": 16,
-  "lastSyncDate": "2026-12-31",
-  "todayCount": 3,
+  "lastSyncDate": "2027-01-01",
+  "todayCount": 1,
   "difficultyCounts": {
-    "easy": 60,
+    "easy": 61,
     "medium": 43,
     "hard": 5,
     "basic": 28
@@ -146,7 +146,8 @@
     "LeetCode_3550._Smallest_Index_With_Digit_Sum_Equal_to_Index": true,
     "LeetCode_Evaluate_the_Bracket_Pairs_of_a_String": true,
     "LeetCode_1807._Evaluate_the_Bracket_Pairs_of_a_String": true,
-    "Codeforces_2272A._Maximize_One_MEX": true
+    "Codeforces_2272A._Maximize_One_MEX": true,
+    "Codeforces_2301A._Deletion_Game": true
   },
   "activityHistory": {
     "2026-11-16": 1,
@@ -187,11 +188,10 @@
     "2026-12-28": 3,
     "2026-12-29": 3,
     "2026-12-30": 3,
-    "2026-12-31": 3
+    "2026-12-31": 3,
+    "2027-01-01": 1
   },
   "todayProblems": [
-    "Evaluate the Bracket Pairs of a String",
-    "1807. Evaluate the Bracket Pairs of a String",
-    "2272A. Maximize One MEX"
+    "2301A. Deletion Game"
   ]
 }
